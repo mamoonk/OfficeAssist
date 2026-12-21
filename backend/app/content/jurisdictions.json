@@ -1,0 +1,42 @@
+{
+  "default_state": "NC",
+  "states": {
+    "NC": {
+      "name": "North Carolina",
+      "disclaimer": "This platform provides general educational content for medical office administrative skills. It is not legal, medical, billing compliance, or employment advice. Requirements for healthcare employers, training programs, and certification pathways may vary by employer, locality, and over time. Verify current requirements with official sources.",
+      "localities": {
+        "Wake County": {
+          "name": "Wake County, NC",
+          "notes": [
+            "Confirm local employer requirements for medical office/front-desk roles (some roles may require specific certifications, background checks, or immunizations).",
+            "For workforce training or funding resources, verify current programs through official Wake County / NC Works / community college channels.",
+            "Use only fictional patient data in all practice activities. Do not enter real PHI."
+          ],
+          "resources": [
+            {"title": "NCWorks Career Center (official)", "url": "https://www.ncworks.gov/", "note": "Verify current local workforce services and training resources."},
+            {"title": "Wake Technical Community College - Health Sciences (official)", "url": "https://www.waketech.edu/programs-courses/credit/health-sciences", "note": "Verify current program availability and admission requirements."},
+            {"title": "NHA (certification information)", "url": "https://www.nhanow.com/", "note": "Verify current CMAA exam blueprint, eligibility, and policies directly with NHA."}
+          ]
+        }
+      },
+      "resources": [
+        {"title": "NC DHHS (official)", "url": "https://www.ncdhhs.gov/", "note": "State health information and agency resources; verify applicability to your role."},
+        {"title": "NHA (certification information)", "url": "https://www.nhanow.com/", "note": "Verify current exam requirements directly with NHA."}
+      ]
+    }
+  },
+  "template_for_new_state": {
+    "name": "State Name",
+    "disclaimer": "Add state-specific educational disclaimer here. Do not claim regulatory compliance without legal review.",
+    "localities": {
+      "Example County": {
+        "name": "Example County, ST",
+        "notes": ["Add local notes/resources to verify."],
+        "resources": [{"title": "Official resource", "url": "https://example.gov", "note": "Verify current requirements."}]
+      }
+    },
+    "resources": [
+      {"title": "Official state resource", "url": "https://example.gov", "note": "Verify current requirements."}
+    ]
+  }
+}
